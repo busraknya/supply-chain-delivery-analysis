@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <config key="compute_median_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="compute_median" type="xboolean" value="false"/>
+        <config key="num_nominal-values_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_integer"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="num_nominal-values" type="xint" value="20"/>
+        <config key="num_nominal-values_output_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_integer"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="num_nominal-values_output" type="xint" value="1000"/>
+        <config key="filter_nominal_columns_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_columnfilter"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <config key="filter_nominal_columns">
+            <entry key="filter-type" type="xstring" value="STANDARD"/>
+            <config key="included_names">
+                <entry key="array-size" type="xint" value="41"/>
+                <entry key="0" type="xstring" value="Type"/>
+                <entry key="1" type="xstring" value="Days for shipping (real)"/>
+                <entry key="2" type="xstring" value="Days for shipment (scheduled)"/>
+                <entry key="3" type="xstring" value="Delivery Status"/>
+                <entry key="4" type="xstring" value="Late_delivery_risk"/>
+                <entry key="5" type="xstring" value="Category Id"/>
+                <entry key="6" type="xstring" value="Category Name"/>
+                <entry key="7" type="xstring" value="Customer City"/>
+                <entry key="8" type="xstring" value="Customer Country"/>
+                <entry key="9" type="xstring" value="Customer Email"/>
+                <entry key="10" type="xstring" value="Customer Fname"/>
+                <entry key="11" type="xstring" value="Customer Id"/>
+                <entry key="12" type="xstring" value="Customer Lname"/>
+                <entry key="13" type="xstring" value="Customer Password"/>
+                <entry key="14" type="xstring" value="Customer Segment"/>
+                <entry key="15" type="xstring" value="Customer State"/>
+                <entry key="16" type="xstring" value="Customer Street"/>
+                <entry key="17" type="xstring" value="Customer Zipcode"/>
+                <entry key="18" type="xstring" value="Department Id"/>
+                <entry key="19" type="xstring" value="Department Name"/>
+                <entry key="20" type="xstring" value="Market"/>
+                <entry key="21" type="xstring" value="Order City"/>
+                <entry key="22" type="xstring" value="Order Country"/>
+                <entry key="23" type="xstring" value="Order Customer Id"/>
+                <entry key="24" type="xstring" value="order date (DateOrders)"/>
+                <entry key="25" type="xstring" value="Order Id"/>
+                <entry key="26" type="xstring" value="Order Item Cardprod Id"/>
+                <entry key="27" type="xstring" value="Order Item Id"/>
+                <entry key="28" type="xstring" value="Order Item Quantity"/>
+                <entry key="29" type="xstring" value="Order Region"/>
+                <entry key="30" type="xstring" value="Order State"/>
+                <entry key="31" type="xstring" value="Order Status"/>
+                <entry key="32" type="xstring" value="Order Zipcode"/>
+                <entry key="33" type="xstring" value="Product Card Id"/>
+                <entry key="34" type="xstring" value="Product Category Id"/>
+                <entry key="35" type="xstring" value="Product Description"/>
+                <entry key="36" type="xstring" value="Product Image"/>
+                <entry key="37" type="xstring" value="Product Name"/>
+                <entry key="38" type="xstring" value="Product Status"/>
+                <entry key="39" type="xstring" value="shipping date (DateOrders)"/>
+                <entry key="40" type="xstring" value="Shipping Mode"/>
+            </config>
+            <config key="excluded_names">
+                <entry key="array-size" type="xint" value="12"/>
+                <entry key="0" type="xstring" value="Benefit per order"/>
+                <entry key="1" type="xstring" value="Sales per customer"/>
+                <entry key="2" type="xstring" value="Latitude"/>
+                <entry key="3" type="xstring" value="Longitude"/>
+                <entry key="4" type="xstring" value="Order Item Discount"/>
+                <entry key="5" type="xstring" value="Order Item Discount Rate"/>
+                <entry key="6" type="xstring" value="Order Item Product Price"/>
+                <entry key="7" type="xstring" value="Order Item Profit Ratio"/>
+                <entry key="8" type="xstring" value="Sales"/>
+                <entry key="9" type="xstring" value="Order Item Total"/>
+                <entry key="10" type="xstring" value="Order Profit Per Order"/>
+                <entry key="11" type="xstring" value="Product Price"/>
+            </config>
+            <entry key="enforce_option" type="xstring" value="EnforceInclusion"/>
+            <config key="name_pattern">
+                <entry key="pattern" type="xstring" value=""/>
+                <entry key="type" type="xstring" value="Wildcard"/>
+                <entry key="caseSensitive" type="xboolean" value="true"/>
+                <entry key="excludeMatching" type="xboolean" value="false"/>
+            </config>
+            <config key="datatype">
+                <config key="typelist"/>
+            </config>
+        </config>
+        <config key="image format_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_string"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="image format" type="xstring" value="SVG"/>
+        <config key="histogram width_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_integer"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="histogram width" type="xint" value="200"/>
+        <config key="histogram height_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_integer"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="histogram height" type="xint" value="100"/>
+        <config key="enable HiLite_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="enable HiLite" type="xboolean" value="false"/>
+        <config key="show min max_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="show min max" type="xboolean" value="true"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <config key="nodecontainer_message">
+        <entry key="type" type="xstring" value="WARNING"/>
+        <entry key="message" type="xstring" value="Maximum number of unique possible values (1000) exceeds for column(s): &quot;Order Item Id&quot;,&quot;order date (DateOrders)&quot;,&quot;Order Id&quot;,&quot;shipping date (DateOrders)&quot;,&quot;Customer Id&quot;,&quot;Order Customer Id&quot;,&quot;Customer Street&quot;,&quot;Order City&quot;,&quot;Customer Lname&quot;,&quot;Order State&quot;"/>
+    </config>
+    <entry key="factory" type="xstring" value="org.knime.base.node.stats.viz.extended.ExtendedStatisticsNodeFactory"/>
+    <entry key="node-name" type="xstring" value="Statistics"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME Statistic Nodes"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.stats"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202604281126"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Statistics Nodes"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.stats.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.0.v202604281126"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="Statistics"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 28, Cols: 16"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+        <config key="port_2">
+            <entry key="index" type="xint" value="2"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 41, Cols: 3"/>
+            <entry key="port_dir_location" type="xstring" value="port_2"/>
+        </config>
+        <config key="port_3">
+            <entry key="index" type="xint" value="3"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 996, Cols: 123"/>
+            <entry key="port_dir_location" type="xstring" value="port_3"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="5ddff641-b697-444f-84b2-9180531a4916"/>
+    </config>
+</config>
